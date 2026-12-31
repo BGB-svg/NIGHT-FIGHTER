@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <title>NIGHT FIGHTER · BBX Ghost FB</title>
+  <link rel="stylesheet" href="css/ui.css">
+  <script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/addons/"}}</script>
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="hud" hidden>
+    <div id="vitals">
+      <strong>কাইতো</strong>
+      <div id="hp" class="meter"><i></i></div>
+      <div id="st" class="meter thin"><i></i></div>
+      <span id="coins"></span>
+      <pre id="objective"></pre>
+    </div>
+    <div id="guide"></div>
+    <canvas id="minimap" width="180" height="180"></canvas>
+    <div id="powers"></div>
+    <div id="boss" hidden><strong></strong><div class="meter"><i></i></div></div>
+    <div id="reticle" hidden></div>
+    <div id="title"></div>
+    <div id="toast"></div>
+    <div id="prompt"></div>
+    <div id="scroll" hidden><strong>লোর স্ক্রল</strong><p></p></div>
+  </div>
+
+  <div id="touch" hidden>
+    <div id="look"></div>
+    <div id="stick"><i></i></div>
+    <div id="pads">
+      <button data-act="light" class="big">কোপ</button><button data-act="heavy">ভারী</button>
+      <button data-act="dodge">ডজ</button><button data-act="block">ব্লক</button>
+    </div>
+    <div id="minor">
+      <button data-act="lock">লক</button><button data-act="view">ক্যামেরা</button><button data-act="interact">কাজ</button><button data-act="sneak">লুকাও</button><button data-act="pause">বিরতি</button>
+    </div>
+    <div id="elements">
+      <button data-act="fire">আগুন</button><button data-act="ice">বরফ</button><button data-act="water">জল</button><button data-act="time">সময়</button>
+    </div>
+  </div>
+
+  <div class="bars"></div>
+  <div id="subtitle" hidden></div>
+  <button id="skip" hidden>বাদ দাও (Enter)</button>
+  <div id="photobar" hidden></div>
+
+  <div id="screen" class="screen">
+    <canvas id="art" hidden></canvas>
+    <div id="panel"></div>
+  </div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
